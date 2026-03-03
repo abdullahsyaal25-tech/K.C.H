@@ -229,38 +229,6 @@ class RBACSeeder extends Seeder
             ['name' => 'delete-departments', 'slug' => 'delete_departments', 'description' => 'Delete departments', 'resource' => 'departments', 'action' => 'delete', 'category' => 'Department Management', 'module' => 'departments', 'segregation_group' => 'department_management', 'risk_level' => 3, 'requires_approval' => true],
 
             // =====================================================================
-            // Billing Management
-            // =====================================================================
-            ['name' => 'view-billing', 'slug' => 'view_billing', 'description' => 'View billing records', 'resource' => 'billing', 'action' => 'view', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 1],
-            ['name' => 'create-billing', 'slug' => 'create_billing', 'description' => 'Create billing records', 'resource' => 'billing', 'action' => 'create', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 2],
-            ['name' => 'edit-billing', 'slug' => 'edit_billing', 'description' => 'Edit billing records', 'resource' => 'billing', 'action' => 'edit', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 2],
-            ['name' => 'delete-billing', 'slug' => 'delete_billing', 'description' => 'Delete billing records', 'resource' => 'billing', 'action' => 'delete', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 3, 'requires_approval' => true],
-            ['name' => 'void-billing', 'slug' => 'void_billing', 'description' => 'Void billing records', 'resource' => 'billing', 'action' => 'void', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 3, 'requires_approval' => true],
-            ['name' => 'manage-billing', 'slug' => 'manage_billing', 'description' => 'Manage billing records (send reminders, etc.)', 'resource' => 'billing', 'action' => 'manage', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 2],
-            ['name' => 'view-billing-reports', 'slug' => 'view_billing_reports', 'description' => 'View billing reports', 'resource' => 'billing-reports', 'action' => 'view', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 2],
-
-            // =====================================================================
-            // Payment Management
-            // =====================================================================
-            ['name' => 'view-payments', 'slug' => 'view_payments', 'description' => 'View payment records', 'resource' => 'payments', 'action' => 'view', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 1],
-            ['name' => 'record-payments', 'slug' => 'record_payments', 'description' => 'Record payments', 'resource' => 'payments', 'action' => 'create', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 2],
-            ['name' => 'process-refunds', 'slug' => 'process_refunds', 'description' => 'Process refunds', 'resource' => 'payments', 'action' => 'refund', 'category' => 'Billing', 'module' => 'billing', 'segregation_group' => 'billing_operations', 'risk_level' => 3, 'requires_approval' => true],
-
-            // =====================================================================
-            // Insurance Management
-            // =====================================================================
-            ['name' => 'view-insurance-claims', 'slug' => 'view_insurance_claims', 'description' => 'View insurance claims', 'resource' => 'insurance-claims', 'action' => 'view', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 1],
-            ['name' => 'create-insurance-claims', 'slug' => 'create_insurance_claims', 'description' => 'Create insurance claims', 'resource' => 'insurance-claims', 'action' => 'create', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 2],
-            ['name' => 'edit-insurance-claims', 'slug' => 'edit_insurance_claims', 'description' => 'Edit insurance claims', 'resource' => 'insurance-claims', 'action' => 'edit', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 2],
-            ['name' => 'delete-insurance-claims', 'slug' => 'delete_insurance_claims', 'description' => 'Delete insurance claims', 'resource' => 'insurance-claims', 'action' => 'delete', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 3, 'requires_approval' => true],
-            ['name' => 'submit-insurance-claims', 'slug' => 'submit_insurance_claims', 'description' => 'Submit insurance claims', 'resource' => 'insurance-claims', 'action' => 'submit', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 2],
-            ['name' => 'process-insurance-claims', 'slug' => 'process_insurance_claims', 'description' => 'Process insurance claims', 'resource' => 'insurance-claims', 'action' => 'process', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 2],
-            ['name' => 'view-insurance-providers', 'slug' => 'view_insurance_providers', 'description' => 'View insurance providers', 'resource' => 'insurance-providers', 'action' => 'view', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 1],
-            ['name' => 'create-insurance-providers', 'slug' => 'create_insurance_providers', 'description' => 'Create insurance providers', 'resource' => 'insurance-providers', 'action' => 'create', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 2],
-            ['name' => 'edit-insurance-providers', 'slug' => 'edit_insurance_providers', 'description' => 'Edit insurance providers', 'resource' => 'insurance-providers', 'action' => 'edit', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 2],
-            ['name' => 'delete-insurance-providers', 'slug' => 'delete_insurance_providers', 'description' => 'Delete insurance providers', 'resource' => 'insurance-providers', 'action' => 'delete', 'category' => 'Insurance', 'module' => 'billing', 'segregation_group' => 'insurance_operations', 'risk_level' => 3, 'requires_approval' => true],
-
-            // =====================================================================
             // Wallet & Revenue Tracking
             // =====================================================================
             ['name' => 'wallet.view', 'slug' => 'wallet_view', 'description' => 'View wallet and revenue tracking', 'resource' => 'wallet', 'action' => 'view', 'category' => 'Finance', 'module' => 'wallet', 'segregation_group' => 'finance', 'risk_level' => 2],
@@ -385,14 +353,6 @@ class RBACSeeder extends Seeder
                 'view-appointments', 'create-appointments', 'edit-appointments', 'delete-appointments',
                 // Department Management
                 'view-departments', 'create-departments', 'edit-departments', 'delete-departments',
-                // Billing
-                'view-billing', 'create-billing', 'edit-billing', 'delete-billing', 'void-billing', 'manage-billing', 'view-billing-reports',
-                // Payments
-                'view-payments', 'record-payments', 'process-refunds',
-                // Insurance
-                'view-insurance-claims', 'create-insurance-claims', 'edit-insurance-claims', 'delete-insurance-claims',
-                'submit-insurance-claims', 'process-insurance-claims',
-                'view-insurance-providers', 'create-insurance-providers', 'edit-insurance-providers', 'delete-insurance-providers',
                 // Wallet
                 'wallet.view',
                 // Pharmacy
@@ -434,14 +394,6 @@ class RBACSeeder extends Seeder
                 'view-appointments', 'create-appointments', 'edit-appointments', 'delete-appointments',
                 // Department Management
                 'view-departments', 'create-departments', 'edit-departments',
-                // Billing
-                'view-billing', 'create-billing', 'edit-billing', 'delete-billing', 'void-billing', 'manage-billing', 'view-billing-reports',
-                // Payments
-                'view-payments', 'record-payments', 'process-refunds',
-                // Insurance
-                'view-insurance-claims', 'create-insurance-claims', 'edit-insurance-claims', 'delete-insurance-claims',
-                'submit-insurance-claims', 'process-insurance-claims',
-                'view-insurance-providers', 'create-insurance-providers', 'edit-insurance-providers', 'delete-insurance-providers',
                 // Wallet
                 'wallet.view',
                 // Pharmacy
@@ -505,12 +457,6 @@ class RBACSeeder extends Seeder
                 'view-doctors',
                 // Appointment Management
                 'view-appointments', 'create-appointments', 'edit-appointments',
-                // Billing (limited)
-                'view-billing', 'create-billing', 'edit-billing',
-                // Payments (limited)
-                'view-payments', 'record-payments',
-                // Insurance (limited)
-                'view-insurance-claims', 'create-insurance-claims',
                 // Limited user view
                 'view-users',
                 // Reports

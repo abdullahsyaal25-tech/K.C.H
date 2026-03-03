@@ -37,14 +37,6 @@ class RolePermissionMappingSeeder extends Seeder
                 'view-appointments', 'create-appointments', 'edit-appointments', 'delete-appointments',
                 // Department Management
                 'view-departments', 'create-departments', 'edit-departments',
-                // Billing
-                'view-billing', 'create-billing', 'edit-billing', 'delete-billing', 'void-billing', 'manage-billing', 'view-billing-reports',
-                // Payments
-                'view-payments', 'record-payments', 'process-refunds',
-                // Insurance
-                'view-insurance-claims', 'create-insurance-claims', 'edit-insurance-claims', 'delete-insurance-claims',
-                'submit-insurance-claims', 'process-insurance-claims',
-                'view-insurance-providers', 'create-insurance-providers', 'edit-insurance-providers', 'delete-insurance-providers',
                 // Wallet
                 'wallet.view',
                 // Pharmacy
@@ -79,14 +71,6 @@ class RolePermissionMappingSeeder extends Seeder
                 'view-appointments', 'create-appointments', 'edit-appointments',
                 // Department Management
                 'view-departments', 'create-departments', 'edit-departments',
-                // Billing
-                'view-billing', 'create-billing', 'edit-billing', 'delete-billing', 'void-billing', 'manage-billing', 'view-billing-reports',
-                // Payments
-                'view-payments', 'record-payments', 'process-refunds',
-                // Insurance
-                'view-insurance-claims', 'create-insurance-claims', 'edit-insurance-claims', 'delete-insurance-claims',
-                'submit-insurance-claims', 'process-insurance-claims',
-                'view-insurance-providers', 'create-insurance-providers', 'edit-insurance-providers', 'delete-insurance-providers',
                 // Wallet
                 'wallet.view',
                 // Medical Records
@@ -105,12 +89,6 @@ class RolePermissionMappingSeeder extends Seeder
                 'view-doctors',
                 // Appointment Management
                 'view-appointments', 'create-appointments', 'edit-appointments',
-                // Billing (limited)
-                'view-billing', 'create-billing', 'edit-billing',
-                // Payments (limited)
-                'view-payments', 'record-payments',
-                // Insurance (limited)
-                'view-insurance-claims', 'create-insurance-claims',
                 // Reports
                 'view-reports',
                 // Settings
@@ -125,12 +103,6 @@ class RolePermissionMappingSeeder extends Seeder
                 'view-doctors',
                 // Appointment Management
                 'view-appointments', 'create-appointments', 'edit-appointments',
-                // Billing (limited)
-                'view-billing', 'create-billing', 'edit-billing',
-                // Payments (limited)
-                'view-payments', 'record-payments',
-                // Insurance (limited)
-                'view-insurance-claims', 'create-insurance-claims',
                 // Limited user view
                 'view-users',
                 // Reports & Settings
