@@ -40,12 +40,12 @@ class RolePermissionMappingSeeder extends Seeder
                 // Wallet
                 'wallet.view',
                 // Pharmacy
-                'view-pharmacy', 'manage-medicines', 'create-medicines', 'edit-medicines',
+                'view-pharmacy', 'manage-medicines', 'create-medicines', 'edit-medicines', 'process-prescriptions',
                 'view-sales', 'create-sales', 'edit-sales',
                 'view-medicine-alerts', 'view-pending-medicine-alerts', 'view-resolved-medicine-alerts',
                 'update-medicine-alerts', 'trigger-medicine-alert-check',
                 // Laboratory
-                'view-laboratory', 'manage-lab-tests', 'create-lab-tests', 'edit-lab-tests',
+                'view-laboratory', 'manage-lab-tests', 'create-lab-tests', 'edit-lab-tests', 'process-test-results',
                 'view-lab-test-requests', 'create-lab-test-requests', 'edit-lab-test-requests', 'process-lab-test-requests',
                 'view-lab-test-results', 'create-lab-test-results', 'edit-lab-test-results', 'verify-lab-test-results',
                 'laboratory.quality.view', 'laboratory.reports.view',
